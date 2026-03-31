@@ -1,0 +1,31 @@
+# ── Core ML & Data ────────────────────────────────────────────────────────────
+numpy>=1.24.0
+pandas>=2.0.0
+scikit-learn>=1.3.0
+
+# ── Visualisation ─────────────────────────────────────────────────────────────
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# ── Streamlit UI ──────────────────────────────────────────────────────────────
+streamlit>=1.28.0
+
+# ── Optional: Flower Federated Learning Framework ─────────────────────────────
+# (The project includes a pure-NumPy FedAvg implementation that works
+#  without Flower. Uncomment below to use the Flower-based variant.)
+# flwr>=1.6.0
+
+# ── Optional: PyTorch (for GPU-accelerated variant) ───────────────────────────
+# torch>=2.0.0
+# torchvision>=0.15.0
+
+# ── Optional: TensorFlow (for TF/Keras variant) ───────────────────────────────
+# tensorflow>=2.13.0
+
+# ── Optional: Differential Privacy ───────────────────────────────────────────
+# tensorflow-privacy>=0.8.0
+# opacus>=1.4.0  # PyTorch DP
+
+# ── Development ───────────────────────────────────────────────────────────────
+jupyter>=1.0.0
+ipykernel>=6.0.0
